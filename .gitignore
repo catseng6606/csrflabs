@@ -1,0 +1,6 @@
+.opencode/
+openspec/
+.env
+.DS_Store
+Thumbs.db
+*.log
